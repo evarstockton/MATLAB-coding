@@ -1,3 +1,4 @@
+%Write a MATLAB script that will select an appropriate material given two starting variables
 shear = 100000; 
 tensile = 50000; 
 
